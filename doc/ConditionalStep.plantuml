@@ -1,0 +1,24 @@
+@startuml ConditionalStep
+title Conditional Step — Predicate with optional branches
+
+start
+:Context_in = {a, b};
+
+if (cond(Context_in)?) then (true)
+  :True Branch;
+  note right
+    Input:  {a,b}
+    Output: {a,b,y}
+  end note
+  :Ctx_true = {a,b,y};
+else (false)
+  :False Branch;
+  note right
+    Input:  {a,b}
+    Output: {a,b,z}
+  end note
+  :Ctx_false = {a,b,z};
+endif
+
+stop
+@enduml

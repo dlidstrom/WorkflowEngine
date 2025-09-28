@@ -1,0 +1,34 @@
+@startuml SimpleWorkflow
+title SimpleWorkflow
+start
+:AddProperties\n;
+note right: Produced:\n* a: System.Int32
+:Transform step\nTransform a to a2 (keep a);
+note right: Required:\n* a: System.Int32\n---\nProduced:\n* a2: System.Int32
+:parallel\nParallel step with 3 sub steps\n00:00:20;
+note right: Required:\n* a: System.Int32\n---\nProduced:\n* b: System.Int32
+fork
+  :simple\nSimple step\n00:00:10;
+  note right: Required:\n* a: System.Int32\n---\nProduced:\n* b: System.Int32
+fork again
+  if (if-step\nConditional step with true-step) then (true)
+    :true-step\nSimple step\n00:00:18;
+    note right: Required:\n* a: System.Int32\n---\nProduced:\n* b: System.Int32
+  else (false)
+    end
+  endif
+  note right: Required:\n* a: System.Int32\n---\nProduced:\n* b: System.Int32
+fork again
+  if (if-step2\nConditional step with true-step and false-step) then (true)
+    :true-step2\nSimple step\n00:00:18;
+    note right: Required:\n* a: System.Int32\n---\nProduced:\n* b: System.Int32
+  else (false)
+    :false-step-skip\nSimple step;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  endif
+  note right: Required:\n* a: System.Int32\n---\nProduced:\n* b: System.Int32
+end fork
+:false-step-skip\nSimple step;
+note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+stop
+@enduml

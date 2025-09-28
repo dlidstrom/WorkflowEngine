@@ -1,0 +1,51 @@
+@startuml ComplexWorkflow
+title ComplexWorkflow
+start
+:AddProperties\n;
+note right: Produced:\n* payment.successful: System.Boolean
+:Parallel 1\nParallel step with 2 sub steps\n00:00:10;
+note right: Required:\n* payment.successful: System.Boolean\n---\nProduced properties: none - please set this in the workflow
+fork
+  :Branch1\nSimple step;
+  note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+fork again
+  if (Branch2\nConditional step with true-step and false-step) then (true)
+    :NestedParallel1\nParallel step with 2 sub steps;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+    fork
+      :NestedParallel1\nSimple step;
+      note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+    fork again
+      :NestedParallel2\nSimple step;
+      note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+    end fork
+  else (false)
+    :FalseBranch\nSimple step;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  endif
+  note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+end fork
+if (Conditional 2\nConditional step with true-step and false-step) then (true)
+  :Parallel\nParallel step with 2 sub steps;
+  note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  fork
+    :TrueParallel1\nSimple step;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  fork again
+    :TrueParallel2\nSimple step;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  end fork
+else (false)
+  :FalseBranch\nParallel step with 2 sub steps;
+  note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  fork
+    :FalseParallel1\nSimple step;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  fork again
+    :FalseParallel2\nSimple step;
+    note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+  end fork
+endif
+note right: Required properties: none - please set this in the workflow\nProduced properties: none - please set this in the workflow
+stop
+@enduml

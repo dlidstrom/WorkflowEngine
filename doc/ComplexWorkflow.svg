@@ -1,0 +1,1290 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  contentStyleType="text/css"
+  height="934px"
+  preserveAspectRatio="none"
+  style="width:2080px;height:934px;background:#FFFFFF;"
+  version="1.1"
+  viewBox="0 0 2080 934"
+  width="2080px"
+  zoomAndPan="magnify">
+  <defs />
+  <g>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      font-weight="bold"
+      lengthAdjust="spacing"
+      textLength="126"
+      x="975.5"
+      y="34.5332">ComplexWorkflow</text>
+    <ellipse
+      cx="1040"
+      cy="58.6094"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <path
+      d="M1109,92.3516 L1109,109.7031 L1089,113.7031 L1109,117.7031 L1109,135.0547 A0,0 0 0 0 1109,135.0547 L1362,135.0547 A0,0 0 0 0 1362,135.0547 L1362,102.3516 L1352,92.3516 L1109,92.3516 A0,0 0 0 0 1109,92.3516 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1352,92.3516 L1352,102.3516 L1362,102.3516 L1352,92.3516 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="59"
+      x="1115"
+      y="110.8467">Produced:</text>
+    <ellipse
+      cx="1120.5"
+      cy="122.5547"
+      fill="#000000"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#000000;stroke-width:0.0;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="220"
+      x="1127"
+      y="127.1982">payment.successful: System.Boolean</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="98"
+      x="991"
+      y="88.6094" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="78"
+      x="1001"
+      y="111.0664">AddProperties</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="3"
+      x="1001"
+      y="126.1602"> </text>
+    <path
+      d="M1151,153.7344 L1151,187.4375 L1131,191.4375 L1151,195.4375 L1151,229.1406 A0,0 0 0 0 1151,229.1406 L1510,229.1406 A0,0 0 0 0 1510,229.1406 L1510,163.7344 L1500,153.7344 L1151,153.7344 A0,0 0 0 0 1151,153.7344 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1500,153.7344 L1500,163.7344 L1510,163.7344 L1500,153.7344 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="55"
+      x="1157"
+      y="172.2295">Required:</text>
+    <ellipse
+      cx="1162.5"
+      cy="183.9375"
+      fill="#000000"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#000000;stroke-width:0.0;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="220"
+      x="1169"
+      y="188.5811">payment.successful: System.Boolean</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="12"
+      x="1157"
+      y="204.9326">---</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1157"
+      y="221.2842">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="65.2813"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="182"
+      x="949"
+      y="158.7969" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="52"
+      x="959"
+      y="181.2539">Parallel 1</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="162"
+      x="959"
+      y="196.3477">Parallel step with 2 sub steps</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="48"
+      x="959"
+      y="211.4414">00:00:10</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="2058"
+      x="11"
+      y="249.1406" />
+    <path
+      d="M129,392.6641 L129,410.0156 L109,414.0156 L129,418.0156 L129,435.3672 A0,0 0 0 0 129,435.3672 L488,435.3672 A0,0 0 0 0 488,435.3672 L488,402.6641 L478,392.6641 L129,392.6641 A0,0 0 0 0 129,392.6641 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M478,392.6641 L478,402.6641 L488,402.6641 L478,392.6641 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="135"
+      y="411.1592">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="135"
+      y="427.5107">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="86"
+      x="23"
+      y="388.9219" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="46"
+      x="33"
+      y="411.3789">Branch1</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="33"
+      y="426.4727">Simple step</text>
+    <path
+      d="M1454.5,265.1406 L1454.5,307.8438 L1813.5,307.8438 L1813.5,275.1406 L1803.5,265.1406 L1454.5,265.1406 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1803.5,265.1406 L1803.5,275.1406 L1813.5,275.1406 L1803.5,265.1406 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1460.5"
+      y="283.6357">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1460.5"
+      y="299.9873">Produced properties: none - please set this in the workflow</text>
+    <polygon
+      fill="#F1F1F1"
+      points="1222.5,307.8438,1442.5,307.8438,1454.5,321.6797,1442.5,335.5156,1222.5,335.5156,1210.5,321.6797,1222.5,307.8438"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="41"
+      x="1222.5"
+      y="319.2627">Branch2</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="220"
+      x="1222.5"
+      y="333.0986">Conditional step with true-step and false-step</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="19"
+      x="1191.5"
+      y="319.2627">true</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="24"
+      x="1454.5"
+      y="319.2627">false</text>
+    <path
+      d="M1153,349.2578 L1153,366.6094 L1133,370.6094 L1153,374.6094 L1153,391.9609 A0,0 0 0 0 1153,391.9609 L1512,391.9609 A0,0 0 0 0 1512,391.9609 L1512,359.2578 L1502,349.2578 L1153,349.2578 A0,0 0 0 0 1153,349.2578 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1502,349.2578 L1502,359.2578 L1512,359.2578 L1502,349.2578 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1159"
+      y="367.7529">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1159"
+      y="384.1045">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="182"
+      x="951"
+      y="345.5156" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="89"
+      x="961"
+      y="367.9727">NestedParallel1</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="162"
+      x="961"
+      y="383.0664">Parallel step with 2 sub steps</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="1032"
+      x="526"
+      y="430.7031" />
+    <path
+      d="M669,460.4453 L669,477.7969 L649,481.7969 L669,485.7969 L669,503.1484 A0,0 0 0 0 669,503.1484 L1028,503.1484 A0,0 0 0 0 1028,503.1484 L1028,470.4453 L1018,460.4453 L669,460.4453 A0,0 0 0 0 669,460.4453 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1018,460.4453 L1018,470.4453 L1028,470.4453 L1018,460.4453 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="675"
+      y="478.9404">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="675"
+      y="495.292">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="109"
+      x="540"
+      y="456.7031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="89"
+      x="550"
+      y="479.1602">NestedParallel1</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="550"
+      y="494.2539">Simple step</text>
+    <path
+      d="M1185,460.4453 L1185,477.7969 L1165,481.7969 L1185,485.7969 L1185,503.1484 A0,0 0 0 0 1185,503.1484 L1544,503.1484 A0,0 0 0 0 1544,503.1484 L1544,470.4453 L1534,460.4453 L1185,460.4453 A0,0 0 0 0 1185,460.4453 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1534,460.4453 L1534,470.4453 L1544,470.4453 L1534,460.4453 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1191"
+      y="478.9404">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1191"
+      y="495.292">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="109"
+      x="1056"
+      y="456.7031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="89"
+      x="1066"
+      y="479.1602">NestedParallel2</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="1066"
+      y="494.2539">Simple step</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="1032"
+      x="526"
+      y="526.8906" />
+    <path
+      d="M1688,349.2578 L1688,366.6094 L1668,370.6094 L1688,374.6094 L1688,391.9609 A0,0 0 0 0 1688,391.9609 L2047,391.9609 A0,0 0 0 0 2047,391.9609 L2047,359.2578 L2037,349.2578 L1688,349.2578 A0,0 0 0 0 1688,349.2578 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M2037,349.2578 L2037,359.2578 L2047,359.2578 L2037,349.2578 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1694"
+      y="367.7529">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1694"
+      y="384.1045">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="90"
+      x="1578"
+      y="345.5156" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="70"
+      x="1588"
+      y="367.9727">FalseBranch</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="1588"
+      y="383.0664">Simple step</text>
+    <polygon
+      fill="#F1F1F1"
+      points="1332.5,538.8906,1344.5,550.8906,1332.5,562.8906,1320.5,550.8906,1332.5,538.8906"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="2058"
+      x="11"
+      y="582.8906" />
+    <path
+      d="M1162,598.8906 L1162,641.5938 L1521,641.5938 L1521,608.8906 L1511,598.8906 L1162,598.8906 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1511,598.8906 L1511,608.8906 L1521,608.8906 L1511,598.8906 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1168"
+      y="617.3857">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1168"
+      y="633.7373">Produced properties: none - please set this in the workflow</text>
+    <polygon
+      fill="#F1F1F1"
+      points="930,641.5938,1150,641.5938,1162,655.4297,1150,669.2656,930,669.2656,918,655.4297,930,641.5938"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="61"
+      x="930"
+      y="653.0127">Conditional 2</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="220"
+      x="930"
+      y="666.8486">Conditional step with true-step and false-step</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="19"
+      x="899"
+      y="653.0127">true</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="24"
+      x="1162"
+      y="653.0127">false</text>
+    <path
+      d="M637,683.0078 L637,700.3594 L617,704.3594 L637,708.3594 L637,725.7109 A0,0 0 0 0 637,725.7109 L996,725.7109 A0,0 0 0 0 996,725.7109 L996,693.0078 L986,683.0078 L637,683.0078 A0,0 0 0 0 637,683.0078 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M986,683.0078 L986,693.0078 L996,693.0078 L986,683.0078 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="643"
+      y="701.5029">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="643"
+      y="717.8545">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="182"
+      x="435"
+      y="679.2656" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="42"
+      x="445"
+      y="701.7227">Parallel</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="162"
+      x="445"
+      y="716.8164">Parallel step with 2 sub steps</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="1002"
+      x="25"
+      y="749.4531" />
+    <path
+      d="M153,779.1953 L153,796.5469 L133,800.5469 L153,804.5469 L153,821.8984 A0,0 0 0 0 153,821.8984 L512,821.8984 A0,0 0 0 0 512,821.8984 L512,789.1953 L502,779.1953 L153,779.1953 A0,0 0 0 0 153,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M502,779.1953 L502,789.1953 L512,789.1953 L502,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="159"
+      y="797.6904">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="159"
+      y="814.042">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="94"
+      x="39"
+      y="775.4531" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="74"
+      x="49"
+      y="797.9102">TrueParallel1</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="49"
+      y="813.0039">Simple step</text>
+    <path
+      d="M654,779.1953 L654,796.5469 L634,800.5469 L654,804.5469 L654,821.8984 A0,0 0 0 0 654,821.8984 L1013,821.8984 A0,0 0 0 0 1013,821.8984 L1013,789.1953 L1003,779.1953 L654,779.1953 A0,0 0 0 0 654,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1003,779.1953 L1003,789.1953 L1013,789.1953 L1003,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="660"
+      y="797.6904">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="660"
+      y="814.042">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="94"
+      x="540"
+      y="775.4531" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="74"
+      x="550"
+      y="797.9102">TrueParallel2</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="550"
+      y="813.0039">Simple step</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="1002"
+      x="25"
+      y="845.6406" />
+    <path
+      d="M1665,683.0078 L1665,700.3594 L1645,704.3594 L1665,708.3594 L1665,725.7109 A0,0 0 0 0 1665,725.7109 L2024,725.7109 A0,0 0 0 0 2024,725.7109 L2024,693.0078 L2014,683.0078 L1665,683.0078 A0,0 0 0 0 1665,683.0078 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M2014,683.0078 L2014,693.0078 L2024,693.0078 L2014,683.0078 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1671"
+      y="701.5029">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1671"
+      y="717.8545">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="182"
+      x="1463"
+      y="679.2656" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="70"
+      x="1473"
+      y="701.7227">FalseBranch</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="162"
+      x="1473"
+      y="716.8164">Parallel step with 2 sub steps</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="1012"
+      x="1047"
+      y="749.4531" />
+    <path
+      d="M1181,779.1953 L1181,796.5469 L1161,800.5469 L1181,804.5469 L1181,821.8984 A0,0 0 0 0 1181,821.8984 L1540,821.8984 A0,0 0 0 0 1540,821.8984 L1540,789.1953 L1530,779.1953 L1181,779.1953 A0,0 0 0 0 1181,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M1530,779.1953 L1530,789.1953 L1540,789.1953 L1530,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1187"
+      y="797.6904">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1187"
+      y="814.042">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="100"
+      x="1061"
+      y="775.4531" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="80"
+      x="1071"
+      y="797.9102">FalseParallel1</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="1071"
+      y="813.0039">Simple step</text>
+    <path
+      d="M1688,779.1953 L1688,796.5469 L1668,800.5469 L1688,804.5469 L1688,821.8984 A0,0 0 0 0 1688,821.8984 L2047,821.8984 A0,0 0 0 0 2047,821.8984 L2047,789.1953 L2037,779.1953 L1688,779.1953 A0,0 0 0 0 1688,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M2037,779.1953 L2037,789.1953 L2047,789.1953 L2037,779.1953 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="334"
+      x="1694"
+      y="797.6904">Required properties: none - please set this in the workflow</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="338"
+      x="1694"
+      y="814.042">Produced properties: none - please set this in the workflow</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="100"
+      x="1568"
+      y="775.4531" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="80"
+      x="1578"
+      y="797.9102">FalseParallel2</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="1578"
+      y="813.0039">Simple step</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="1012"
+      x="1047"
+      y="845.6406" />
+    <polygon
+      fill="#F1F1F1"
+      points="1040,857.6406,1052,869.6406,1040,881.6406,1028,869.6406,1040,857.6406"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <ellipse
+      cx="1040"
+      cy="912.6406"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="1040"
+      cy="912.6406"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1040"
+      x2="1040"
+      y1="68.6094"
+      y2="88.6094" />
+    <polygon
+      fill="#181818"
+      points="1036,78.6094,1040,88.6094,1044,78.6094,1040,82.6094"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1040"
+      x2="1040"
+      y1="138.7969"
+      y2="158.7969" />
+    <polygon
+      fill="#181818"
+      points="1036,148.7969,1040,158.7969,1044,148.7969,1040,152.7969"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="594.5"
+      x2="594.5"
+      y1="436.7031"
+      y2="456.7031" />
+    <polygon
+      fill="#181818"
+      points="590.5,446.7031,594.5,456.7031,598.5,446.7031,594.5,450.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1110.5"
+      x2="1110.5"
+      y1="436.7031"
+      y2="456.7031" />
+    <polygon
+      fill="#181818"
+      points="1106.5,446.7031,1110.5,456.7031,1114.5,446.7031,1110.5,450.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="594.5"
+      x2="594.5"
+      y1="506.8906"
+      y2="526.8906" />
+    <polygon
+      fill="#181818"
+      points="590.5,516.8906,594.5,526.8906,598.5,516.8906,594.5,520.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1110.5"
+      x2="1110.5"
+      y1="506.8906"
+      y2="526.8906" />
+    <polygon
+      fill="#181818"
+      points="1106.5,516.8906,1110.5,526.8906,1114.5,516.8906,1110.5,520.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1042"
+      x2="1042"
+      y1="395.7031"
+      y2="430.7031" />
+    <polygon
+      fill="#181818"
+      points="1038,420.7031,1042,430.7031,1046,420.7031,1042,424.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1210.5"
+      x2="1042"
+      y1="321.6797"
+      y2="321.6797" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1042"
+      x2="1042"
+      y1="321.6797"
+      y2="345.5156" />
+    <polygon
+      fill="#181818"
+      points="1038,335.5156,1042,345.5156,1046,335.5156,1042,339.5156"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1454.5"
+      x2="1623"
+      y1="321.6797"
+      y2="321.6797" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1623"
+      x2="1623"
+      y1="321.6797"
+      y2="345.5156" />
+    <polygon
+      fill="#181818"
+      points="1619,335.5156,1623,345.5156,1627,335.5156,1623,339.5156"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1042"
+      x2="1042"
+      y1="532.8906"
+      y2="550.8906" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1042"
+      x2="1320.5"
+      y1="550.8906"
+      y2="550.8906" />
+    <polygon
+      fill="#181818"
+      points="1310.5,546.8906,1320.5,550.8906,1310.5,554.8906,1314.5,550.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1623"
+      x2="1623"
+      y1="395.7031"
+      y2="550.8906" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1623"
+      x2="1344.5"
+      y1="550.8906"
+      y2="550.8906" />
+    <polygon
+      fill="#181818"
+      points="1354.5,546.8906,1344.5,550.8906,1354.5,554.8906,1350.5,550.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="66"
+      x2="66"
+      y1="255.1406"
+      y2="388.9219" />
+    <polygon
+      fill="#181818"
+      points="62,378.9219,66,388.9219,70,378.9219,66,382.9219"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1332.5"
+      x2="1332.5"
+      y1="255.1406"
+      y2="307.8438" />
+    <polygon
+      fill="#181818"
+      points="1328.5,297.8438,1332.5,307.8438,1336.5,297.8438,1332.5,301.8438"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="66"
+      x2="66"
+      y1="439.1094"
+      y2="582.8906" />
+    <polygon
+      fill="#181818"
+      points="62,572.8906,66,582.8906,70,572.8906,66,576.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1332.5"
+      x2="1332.5"
+      y1="562.8906"
+      y2="582.8906" />
+    <polygon
+      fill="#181818"
+      points="1328.5,572.8906,1332.5,582.8906,1336.5,572.8906,1332.5,576.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1040"
+      x2="1040"
+      y1="224.0781"
+      y2="249.1406" />
+    <polygon
+      fill="#181818"
+      points="1036,239.1406,1040,249.1406,1044,239.1406,1040,243.1406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="86"
+      x2="86"
+      y1="755.4531"
+      y2="775.4531" />
+    <polygon
+      fill="#181818"
+      points="82,765.4531,86,775.4531,90,765.4531,86,769.4531"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="587"
+      x2="587"
+      y1="755.4531"
+      y2="775.4531" />
+    <polygon
+      fill="#181818"
+      points="583,765.4531,587,775.4531,591,765.4531,587,769.4531"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="86"
+      x2="86"
+      y1="825.6406"
+      y2="845.6406" />
+    <polygon
+      fill="#181818"
+      points="82,835.6406,86,845.6406,90,835.6406,86,839.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="587"
+      x2="587"
+      y1="825.6406"
+      y2="845.6406" />
+    <polygon
+      fill="#181818"
+      points="583,835.6406,587,845.6406,591,835.6406,587,839.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="526"
+      x2="526"
+      y1="729.4531"
+      y2="749.4531" />
+    <polygon
+      fill="#181818"
+      points="522,739.4531,526,749.4531,530,739.4531,526,743.4531"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1111"
+      x2="1111"
+      y1="755.4531"
+      y2="775.4531" />
+    <polygon
+      fill="#181818"
+      points="1107,765.4531,1111,775.4531,1115,765.4531,1111,769.4531"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1618"
+      x2="1618"
+      y1="755.4531"
+      y2="775.4531" />
+    <polygon
+      fill="#181818"
+      points="1614,765.4531,1618,775.4531,1622,765.4531,1618,769.4531"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1111"
+      x2="1111"
+      y1="825.6406"
+      y2="845.6406" />
+    <polygon
+      fill="#181818"
+      points="1107,835.6406,1111,845.6406,1115,835.6406,1111,839.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1618"
+      x2="1618"
+      y1="825.6406"
+      y2="845.6406" />
+    <polygon
+      fill="#181818"
+      points="1614,835.6406,1618,845.6406,1622,835.6406,1618,839.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1554"
+      x2="1554"
+      y1="729.4531"
+      y2="749.4531" />
+    <polygon
+      fill="#181818"
+      points="1550,739.4531,1554,749.4531,1558,739.4531,1554,743.4531"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="918"
+      x2="526"
+      y1="655.4297"
+      y2="655.4297" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="526"
+      x2="526"
+      y1="655.4297"
+      y2="679.2656" />
+    <polygon
+      fill="#181818"
+      points="522,669.2656,526,679.2656,530,669.2656,526,673.2656"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1162"
+      x2="1554"
+      y1="655.4297"
+      y2="655.4297" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1554"
+      x2="1554"
+      y1="655.4297"
+      y2="679.2656" />
+    <polygon
+      fill="#181818"
+      points="1550,669.2656,1554,679.2656,1558,669.2656,1554,673.2656"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="526"
+      x2="526"
+      y1="851.6406"
+      y2="869.6406" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="526"
+      x2="1028"
+      y1="869.6406"
+      y2="869.6406" />
+    <polygon
+      fill="#181818"
+      points="1018,865.6406,1028,869.6406,1018,873.6406,1022,869.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1554"
+      x2="1554"
+      y1="851.6406"
+      y2="869.6406" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1554"
+      x2="1052"
+      y1="869.6406"
+      y2="869.6406" />
+    <polygon
+      fill="#181818"
+      points="1062,865.6406,1052,869.6406,1062,873.6406,1058,869.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1040"
+      x2="1040"
+      y1="588.8906"
+      y2="641.5938" />
+    <polygon
+      fill="#181818"
+      points="1036,631.5938,1040,641.5938,1044,631.5938,1040,635.5938"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="1040"
+      x2="1040"
+      y1="881.6406"
+      y2="901.6406" />
+    <polygon
+      fill="#181818"
+      points="1036,891.6406,1040,901.6406,1044,891.6406,1040,895.6406"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <!--SRC=[rPJ1ReCm38RlF8MFxIIgbcDwMYVjE5Nhf5suP61AjDHXIL3Njv-15fKARTLwIIKa4XdYp_R_nokl4PxChjBu_MxiPw7DFd9UMX-9npnVMrEXzGfTIik8Z4UmQbjw0Hp9wmnpaT83LFAmG_8pLsSPEbVKMi3cu3pkPYjZD4gAn5fQgJLgMAJKh_cJ2lRAbv20gp_QFQUQpmK_Y_amvIj-rSfUdJAbE8uvrn4KghuM0MG88GQkMZe4XnvygHmeuZV2_jI8WXSHW5XPILd9u1lLTAh5N79WZEuVUMw71BcLYfX85J3fQ9EKdWpboYj3yhpJtjOOjrj9EHHIksuxROubc3JnAH_5TRyW1_BJjFuStBBzAuYcD237wOrNSZ79uC3xYOxW9s7ZOoEhhlV8ue99gx6Zf9wRTQVGaIe2gO4hK4Ke_kxRsNZxtD8tExo_awynTY2ZwKqjthYAtmmT4F2PcGVOIT0Mw7fzOU6XWUzGDYt_7Ufcm7qNmcalqI2ed3VL3m00]-->
+  </g>
+</svg>

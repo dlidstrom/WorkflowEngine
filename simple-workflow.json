@@ -1,0 +1,372 @@
+{
+  "workflowName": "SimpleWorkflow",
+  "workflowId": "d87e15b5-2c96-474f-81af-db3b92a00ffb",
+  "design": [
+    {
+      "stepName": "AddProperties",
+      "producedProperties": [
+        {
+          "key": "a",
+          "type": "System.Int32"
+        }
+      ]
+    },
+    {
+      "stepName": "Transform step",
+      "stepDescription": "Transform a to a2 (keep a)",
+      "requiredProperties": [
+        {
+          "key": "a",
+          "type": "System.Int32"
+        }
+      ],
+      "producedProperties": [
+        {
+          "key": "a2",
+          "type": "System.Int32"
+        }
+      ],
+      "subSteps": []
+    },
+    {
+      "stepName": "parallel",
+      "stepDescription": "Parallel step with 3 sub steps",
+      "timeout": "00:00:20",
+      "requiredProperties": [
+        {
+          "key": "a",
+          "type": "System.Int32"
+        }
+      ],
+      "producedProperties": [
+        {
+          "key": "b",
+          "type": "System.Int32"
+        }
+      ],
+      "subSteps": [
+        {
+          "stepName": "simple",
+          "stepDescription": "Simple step",
+          "timeout": "00:00:10",
+          "requiredProperties": [
+            {
+              "key": "a",
+              "type": "System.Int32"
+            }
+          ],
+          "producedProperties": [
+            {
+              "key": "b",
+              "type": "System.Int32"
+            }
+          ],
+          "subSteps": []
+        },
+        {
+          "stepName": "if-step",
+          "stepDescription": "Conditional step with true-step",
+          "timeout": "00:00:15",
+          "requiredProperties": [
+            {
+              "key": "a",
+              "type": "System.Int32"
+            }
+          ],
+          "producedProperties": [
+            {
+              "key": "b",
+              "type": "System.Int32"
+            }
+          ],
+          "subSteps": [
+            {
+              "stepName": "true-step",
+              "stepDescription": "Simple step",
+              "timeout": "00:00:18",
+              "requiredProperties": [
+                {
+                  "key": "a",
+                  "type": "System.Int32"
+                }
+              ],
+              "producedProperties": [
+                {
+                  "key": "b",
+                  "type": "System.Int32"
+                }
+              ],
+              "subSteps": []
+            }
+          ]
+        },
+        {
+          "stepName": "if-step2",
+          "stepDescription": "Conditional step with true-step and false-step",
+          "timeout": "00:00:15",
+          "requiredProperties": [
+            {
+              "key": "a",
+              "type": "System.Int32"
+            }
+          ],
+          "producedProperties": [
+            {
+              "key": "b",
+              "type": "System.Int32"
+            }
+          ],
+          "subSteps": [
+            {
+              "stepName": "true-step2",
+              "stepDescription": "Simple step",
+              "timeout": "00:00:18",
+              "requiredProperties": [
+                {
+                  "key": "a",
+                  "type": "System.Int32"
+                }
+              ],
+              "producedProperties": [
+                {
+                  "key": "b",
+                  "type": "System.Int32"
+                }
+              ],
+              "subSteps": []
+            },
+            {
+              "stepName": "false-step-skip",
+              "stepDescription": "Simple step",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stepName": "false-step-skip",
+      "stepDescription": "Simple step",
+      "requiredProperties": [],
+      "producedProperties": [],
+      "subSteps": [],
+      "annotation": [
+        "Required properties: none - please set this in the workflow",
+        "Produced properties: none - please set this in the workflow"
+      ]
+    }
+  ],
+  "isSuccess": false,
+  "error": {
+    "errorMessage": "Step parallel is missing produced properties: b"
+  },
+  "totalDuration": "00:00:00.7765575",
+  "executionLog": [
+    {
+      "stepIndex": 0,
+      "stepName": "AddProperties",
+      "timestamp": "2025-09-25T13:35:30.1305203Z",
+      "eventType": "Started",
+      "message": "Starting",
+      "properties": {}
+    },
+    {
+      "stepIndex": 0,
+      "stepName": "AddProperties",
+      "timestamp": "2025-09-25T13:35:30.130598Z",
+      "eventType": "Completed",
+      "message": "Completed",
+      "durationMs": 0.0788,
+      "properties": {
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Transform step",
+      "timestamp": "2025-09-25T13:35:30.1306619Z",
+      "eventType": "Started",
+      "message": "Starting",
+      "properties": {
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Transform step",
+      "timestamp": "2025-09-25T13:35:30.1307138Z",
+      "eventType": "Completed",
+      "message": "Completed",
+      "durationMs": 0.0521,
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "parallel",
+      "timestamp": "2025-09-25T13:35:30.1307317Z",
+      "eventType": "Started",
+      "message": "Starting",
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "parallel",
+      "timestamp": "2025-09-25T13:35:30.1307724Z",
+      "eventType": "ParallelStarted",
+      "message": "Starting 3 parallel steps",
+      "properties": {
+        "parallelStepCount": 3,
+        "parallelSteps": [
+          "simple",
+          "if-step",
+          "if-step2"
+        ]
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "simple",
+      "timestamp": "2025-09-25T13:35:30.1307756Z",
+      "eventType": "Started",
+      "message": "parallel",
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "if-step",
+      "timestamp": "2025-09-25T13:35:30.1312038Z",
+      "eventType": "Started",
+      "message": "parallel",
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "if-step",
+      "timestamp": "2025-09-25T13:35:30.1312722Z",
+      "eventType": "ConditionalEvaluated",
+      "message": "Condition: True",
+      "properties": {
+        "workflow.conditionResult": true,
+        "workflow.branchTaken": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "true-step",
+      "timestamp": "2025-09-25T13:35:30.1312738Z",
+      "eventType": "Started",
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "if-step2",
+      "timestamp": "2025-09-25T13:35:30.1316103Z",
+      "eventType": "Started",
+      "message": "parallel",
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "if-step2",
+      "timestamp": "2025-09-25T13:35:30.1316715Z",
+      "eventType": "ConditionalEvaluated",
+      "message": "Condition: False",
+      "properties": {
+        "workflow.conditionResult": false,
+        "workflow.branchTaken": false
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "false-step-skip",
+      "timestamp": "2025-09-25T13:35:30.1316731Z",
+      "eventType": "Started",
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "false-step-skip",
+      "timestamp": "2025-09-25T13:35:30.131676Z",
+      "eventType": "Completed",
+      "durationMs": 0.0027,
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "if-step2",
+      "timestamp": "2025-09-25T13:35:30.13168Z",
+      "eventType": "Completed",
+      "message": "parallel",
+      "durationMs": 0.0704,
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "simple",
+      "timestamp": "2025-09-25T13:35:30.3746615Z",
+      "eventType": "Completed",
+      "message": "parallel",
+      "durationMs": 243.8845,
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "true-step",
+      "timestamp": "2025-09-25T13:35:30.9070651Z",
+      "eventType": "Completed",
+      "durationMs": 775.7893,
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "if-step",
+      "timestamp": "2025-09-25T13:35:30.9070778Z",
+      "eventType": "Completed",
+      "message": "parallel",
+      "durationMs": 775.8748,
+      "properties": {
+        "a2": 2,
+        "a": 1
+      }
+    }
+  ]
+}

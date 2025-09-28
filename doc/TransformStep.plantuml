@@ -1,0 +1,17 @@
+@startuml TransformStep
+title Transform Step — Keep original variable
+
+start
+:Ctx_in = {a, ...};
+
+:Transform T: a -> b (keep a);
+note right
+  Reads a
+  Produces b
+  Keeps a
+end note
+
+:Ctx_out = {a, b, ...};
+
+stop
+@enduml

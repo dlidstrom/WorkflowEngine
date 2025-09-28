@@ -1,0 +1,742 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  contentStyleType="text/css"
+  height="1071px"
+  preserveAspectRatio="none"
+  style="width:457px;height:1071px;background:#FFFFFF;"
+  version="1.1"
+  viewBox="0 0 457 1071"
+  width="457px"
+  zoomAndPan="magnify">
+  <defs />
+  <g>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      font-weight="bold"
+      lengthAdjust="spacing"
+      textLength="236.4375"
+      x="108.7813"
+      y="34.5332">Workflow Step Types — Overview</text>
+    <rect
+      fill="none"
+      height="229.8906"
+      style="stroke:#000000;stroke-width:1.5;"
+      width="317"
+      x="79"
+      y="49.6094" />
+    <path
+      d="M164,49.6094 L164,60.2188 L154,70.2188 L79,70.2188 "
+      fill="none"
+      style="stroke:#000000;stroke-width:1.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      lengthAdjust="spacing"
+      textLength="75"
+      x="82"
+      y="65.1426">Simple Step</text>
+    <ellipse
+      cx="144"
+      cy="90.2188"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <path
+      d="M219,123.9609 L219,141.3125 L199,145.3125 L219,149.3125 L219,166.6641 A0,0 0 0 0 219,166.6641 L386,166.6641 A0,0 0 0 0 386,166.6641 L386,133.9609 L376,123.9609 L219,123.9609 A0,0 0 0 0 219,123.9609 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M376,123.9609 L376,133.9609 L386,133.9609 L376,123.9609 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="140"
+      x="225"
+      y="142.4561">Reads existing variables</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="146"
+      x="225"
+      y="158.8076">May add/modify variables</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="110"
+      x="89"
+      y="120.2188" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="65"
+      x="99"
+      y="142.6758">Input Ctx {a}</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="90"
+      x="99"
+      y="157.7695">Call Function F()</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="104"
+      x="92"
+      y="190.4063" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="84"
+      x="102"
+      y="212.8633">Output Ctx {a,b}</text>
+    <ellipse
+      cx="144"
+      cy="256.5"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="144"
+      cy="256.5"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <rect
+      fill="none"
+      height="278.7969"
+      style="stroke:#000000;stroke-width:1.5;"
+      width="248"
+      x="21"
+      y="289.5" />
+    <path
+      d="M135,289.5 L135,300.1094 L125,310.1094 L21,310.1094 "
+      fill="none"
+      style="stroke:#000000;stroke-width:1.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      lengthAdjust="spacing"
+      textLength="104"
+      x="24"
+      y="305.0332">Conditional Step</text>
+    <ellipse
+      cx="144"
+      cy="330.1094"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <polygon
+      fill="#F1F1F1"
+      points="118.5,360.1094,169.5,360.1094,181.5,372.1094,169.5,384.1094,118.5,384.1094,106.5,372.1094,118.5,360.1094"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="51"
+      x="118.5"
+      y="376.6104">predicate?</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="19"
+      x="87.5"
+      y="369.6924">true</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="11"
+      lengthAdjust="spacing"
+      textLength="24"
+      x="181.5"
+      y="369.6924">false</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="86"
+      x="43.5"
+      y="394.1094" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="53.5"
+      y="416.5664">True branch</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="95"
+      x="39"
+      y="449.2031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="75"
+      x="49"
+      y="471.6602">Ctx {a} -&gt; {a,y}</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="92"
+      x="155.5"
+      y="394.1094" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="72"
+      x="165.5"
+      y="416.5664">False branch</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="95"
+      x="154"
+      y="449.2031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="75"
+      x="164"
+      y="471.6602">Ctx {a} -&gt; {a,z}</text>
+    <polygon
+      fill="#F1F1F1"
+      points="144,490.2969,156,502.2969,144,514.2969,132,502.2969,144,490.2969"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <ellipse
+      cx="144"
+      cy="545.2969"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="144"
+      cy="545.2969"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <rect
+      fill="none"
+      height="296.9844"
+      style="stroke:#000000;stroke-width:1.5;"
+      width="435"
+      x="11"
+      y="578.2969" />
+    <path
+      d="M101,578.2969 L101,588.9063 L91,598.9063 L11,598.9063 "
+      fill="none"
+      style="stroke:#000000;stroke-width:1.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      lengthAdjust="spacing"
+      textLength="80"
+      x="14"
+      y="593.8301">Parallel Step</text>
+    <ellipse
+      cx="144"
+      cy="618.9063"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="248"
+      x="21"
+      y="648.9063" />
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="97"
+      x="33"
+      y="674.9063" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="52"
+      x="43"
+      y="697.3633">Branch 1;</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="77"
+      x="43"
+      y="712.457">Ctx {a} -&gt; {a,p}</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="97"
+      x="158"
+      y="674.9063" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="52"
+      x="168"
+      y="697.3633">Branch 2;</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="77"
+      x="168"
+      y="712.457">Ctx {a} -&gt; {a,q}</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="248"
+      x="21"
+      y="745.0938" />
+    <path
+      d="M232,774.8359 L232,792.1875 L212,796.1875 L232,800.1875 L232,817.5391 A0,0 0 0 0 232,817.5391 L436,817.5391 A0,0 0 0 0 436,817.5391 L436,784.8359 L426,774.8359 L232,774.8359 A0,0 0 0 0 232,774.8359 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M426,774.8359 L426,784.8359 L436,784.8359 L426,774.8359 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="183"
+      x="238"
+      y="793.3311">Merge strategy must be defined</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="163"
+      x="238"
+      y="809.6826">(e.g., union, last-writer-wins)</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="136"
+      x="76"
+      y="771.0938" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="74"
+      x="86"
+      y="793.5508">Join &amp; Merge;</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="116"
+      x="86"
+      y="808.6445">{a,p} ⊔ {a,q} -&gt; {a,p,q}</text>
+    <ellipse
+      cx="144"
+      cy="852.2813"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="144"
+      cy="852.2813"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <rect
+      fill="none"
+      height="174.7969"
+      style="stroke:#000000;stroke-width:1.5;"
+      width="370"
+      x="72"
+      y="885.2813" />
+    <path
+      d="M180,885.2813 L180,895.8906 L170,905.8906 L72,905.8906 "
+      fill="none"
+      style="stroke:#000000;stroke-width:1.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      lengthAdjust="spacing"
+      textLength="98"
+      x="75"
+      y="900.8145">Transform Step</text>
+    <ellipse
+      cx="144"
+      cy="925.8906"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <path
+      d="M226,959.6328 L226,976.9844 L206,980.9844 L226,984.9844 L226,1002.3359 A0,0 0 0 0 226,1002.3359 L432,1002.3359 A0,0 0 0 0 432,1002.3359 L432,969.6328 L422,959.6328 L226,959.6328 A0,0 0 0 0 226,959.6328 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M422,959.6328 L422,969.6328 L432,969.6328 L422,959.6328 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="182"
+      x="232"
+      y="978.1279">Option A: keep original (-&gt;{a,b})</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="185"
+      x="232"
+      y="994.4795">Option B: replace/remove (-&gt;{b})</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="124"
+      x="82"
+      y="955.8906" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="35"
+      x="92"
+      y="978.3477">Ctx {a}</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="104"
+      x="92"
+      y="993.4414">Transform T: a -&gt; b</text>
+    <ellipse
+      cx="144"
+      cy="1037.0781"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="144"
+      cy="1037.0781"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="100.2188"
+      y2="120.2188" />
+    <polygon
+      fill="#181818"
+      points="140,110.2188,144,120.2188,148,110.2188,144,114.2188"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="170.4063"
+      y2="190.4063" />
+    <polygon
+      fill="#181818"
+      points="140,180.4063,144,190.4063,148,180.4063,144,184.4063"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="225.5"
+      y2="245.5" />
+    <polygon
+      fill="#181818"
+      points="140,235.5,144,245.5,148,235.5,144,239.5"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="86.5"
+      x2="86.5"
+      y1="429.2031"
+      y2="449.2031" />
+    <polygon
+      fill="#181818"
+      points="82.5,439.2031,86.5,449.2031,90.5,439.2031,86.5,443.2031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="201.5"
+      x2="201.5"
+      y1="429.2031"
+      y2="449.2031" />
+    <polygon
+      fill="#181818"
+      points="197.5,439.2031,201.5,449.2031,205.5,439.2031,201.5,443.2031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="106.5"
+      x2="86.5"
+      y1="372.1094"
+      y2="372.1094" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="86.5"
+      x2="86.5"
+      y1="372.1094"
+      y2="394.1094" />
+    <polygon
+      fill="#181818"
+      points="82.5,384.1094,86.5,394.1094,90.5,384.1094,86.5,388.1094"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="181.5"
+      x2="201.5"
+      y1="372.1094"
+      y2="372.1094" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="201.5"
+      x2="201.5"
+      y1="372.1094"
+      y2="394.1094" />
+    <polygon
+      fill="#181818"
+      points="197.5,384.1094,201.5,394.1094,205.5,384.1094,201.5,388.1094"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="86.5"
+      x2="86.5"
+      y1="484.2969"
+      y2="502.2969" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="86.5"
+      x2="132"
+      y1="502.2969"
+      y2="502.2969" />
+    <polygon
+      fill="#181818"
+      points="122,498.2969,132,502.2969,122,506.2969,126,502.2969"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="201.5"
+      x2="201.5"
+      y1="484.2969"
+      y2="502.2969" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="201.5"
+      x2="156"
+      y1="502.2969"
+      y2="502.2969" />
+    <polygon
+      fill="#181818"
+      points="166,498.2969,156,502.2969,166,506.2969,162,502.2969"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="340.1094"
+      y2="360.1094" />
+    <polygon
+      fill="#181818"
+      points="140,350.1094,144,360.1094,148,350.1094,144,354.1094"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="514.2969"
+      y2="534.2969" />
+    <polygon
+      fill="#181818"
+      points="140,524.2969,144,534.2969,148,524.2969,144,528.2969"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="81.5"
+      x2="81.5"
+      y1="654.9063"
+      y2="674.9063" />
+    <polygon
+      fill="#181818"
+      points="77.5,664.9063,81.5,674.9063,85.5,664.9063,81.5,668.9063"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="206.5"
+      x2="206.5"
+      y1="654.9063"
+      y2="674.9063" />
+    <polygon
+      fill="#181818"
+      points="202.5,664.9063,206.5,674.9063,210.5,664.9063,206.5,668.9063"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="81.5"
+      x2="81.5"
+      y1="725.0938"
+      y2="745.0938" />
+    <polygon
+      fill="#181818"
+      points="77.5,735.0938,81.5,745.0938,85.5,735.0938,81.5,739.0938"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="206.5"
+      x2="206.5"
+      y1="725.0938"
+      y2="745.0938" />
+    <polygon
+      fill="#181818"
+      points="202.5,735.0938,206.5,745.0938,210.5,735.0938,206.5,739.0938"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="628.9063"
+      y2="648.9063" />
+    <polygon
+      fill="#181818"
+      points="140,638.9063,144,648.9063,148,638.9063,144,642.9063"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="751.0938"
+      y2="771.0938" />
+    <polygon
+      fill="#181818"
+      points="140,761.0938,144,771.0938,148,761.0938,144,765.0938"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="821.2813"
+      y2="841.2813" />
+    <polygon
+      fill="#181818"
+      points="140,831.2813,144,841.2813,148,831.2813,144,835.2813"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="935.8906"
+      y2="955.8906" />
+    <polygon
+      fill="#181818"
+      points="140,945.8906,144,955.8906,148,945.8906,144,949.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="144"
+      x2="144"
+      y1="1006.0781"
+      y2="1026.0781" />
+    <polygon
+      fill="#181818"
+      points="140,1016.0781,144,1026.0781,148,1016.0781,144,1020.0781"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <!--SRC=[VLDDQzj04BtxLpnoA1BO2UbHXfJ6O6WXE3I6NdfPUKVo4cbtkxkoemH3pZtd5-QNTBIocweHFUsWUU_Dcmy55Ih2T-FkYyhiSHV8OjrQydXzVi5gHswdQ3-PME622ifedDsfsZAdWvxXQGBum4b-io_QDW6By80dSVYX5wAgi6pq9lAMIJfda3Q1u5IvxHZ0DnBIWnwK3qgNs0cdH5wHZyaRqK98UL4RgOfsa2GjerHNTjM4jxhJ_32FdeoT70Q-5qRB68fgnBmga5X7Kcr4e4yfmfOqak0QIgENRCqXSYVqPZlllnmRnUoggzl6kbHvGb88VewyPHV_Z_ZO4zbSCMxyLZYU98svBdXnlUPrB83BESzz86-ZV0U4A8NI0_Z7T_2V9pSdxUohKHeVS4Ek98P7IRp-UkdHfof7uZ_hZIHswtYePOkwyG4vGLAXDCa8IUYyF9-YqTph59NmORPtAf2RxPNswN3N8zDPSoUUlTPZ5_dd5jzGwmoYCvsFs5tPgFavmptnZs0uexfpIMPNyRBIlr7N6HpPIcpemb5jTXHXFUYTvTy0]-->
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+@startuml StepTypes
+title Workflow Step Types — Overview
+
+partition "Simple Step" {
+  start
+  :Input Ctx {a}\nCall Function F();
+  note right
+    Reads existing variables
+    May add/modify variables
+  end note
+  :Output Ctx {a,b};
+  stop
+}
+
+partition "Conditional Step" {
+  start
+  if (predicate?) then (true)
+    :True branch;
+    :Ctx {a} -> {a,y};
+  else (false)
+    :False branch;
+    :Ctx {a} -> {a,z};
+  endif
+  stop
+}
+
+partition "Parallel Step" {
+  start
+  fork
+    :Branch 1;\nCtx {a} -> {a,p};
+  fork again
+    :Branch 2;\nCtx {a} -> {a,q};
+  end fork
+  :Join & Merge;\n{a,p} ⊔ {a,q} -> {a,p,q};
+  note right
+    Merge strategy must be defined
+    (e.g., union, last-writer-wins)
+  end note
+  stop
+}
+
+partition "Transform Step" {
+  start
+  :Ctx {a}\nTransform T: a -> b;
+  note right
+    Option A: keep original (->{a,b})
+    Option B: replace/remove (->{b})
+  end note
+  stop
+}
+@enduml

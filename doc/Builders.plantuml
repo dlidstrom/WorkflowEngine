@@ -1,0 +1,33 @@
+@startuml Builders
+
+interface IBuild
+{
+  Workflow Build();
+}
+
+interface IConnectObserver
+{
+  IConnectObserver ConnectObserver(IStepObserver observer);
+  IBuild ConnectObservers(IStepObserver[] observers);
+}
+IBuild <|-- IConnectObserver
+
+interface IAddProperties
+{
+  IAddSteps AddProperties(Action<IProperties> action);
+}
+IAddSteps <|-- IAddProperties
+
+interface IAddSteps
+{
+  IAddSteps AddStep(WorkflowStep workflowStep);
+}
+IOnError <|-- IAddSteps
+
+interface IOnError
+{
+  IOnError OnError(WorkflowConditionFunc condition, WorkflowStep errorStep);
+}
+IConnectObserver <|-- IOnError
+
+@enduml

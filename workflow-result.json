@@ -1,0 +1,472 @@
+{
+  "workflowName": "ComplexWorkflow",
+  "workflowId": "185f1ad5-75d9-439d-944b-2bdef5066856",
+  "design": [
+    {
+      "stepName": "AddProperties",
+      "producedProperties": [
+        {
+          "key": "payment.successful",
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "stepName": "Parallel 1",
+      "stepDescription": "Parallel step with 2 sub steps",
+      "timeout": "00:00:10",
+      "requiredProperties": [
+        {
+          "key": "payment.successful",
+          "type": "System.Boolean"
+        }
+      ],
+      "producedProperties": [],
+      "subSteps": [
+        {
+          "stepName": "Branch1",
+          "stepDescription": "Simple step",
+          "requiredProperties": [],
+          "producedProperties": [],
+          "subSteps": [],
+          "annotation": [
+            "Required properties: none - please set this in the workflow",
+            "Produced properties: none - please set this in the workflow"
+          ]
+        },
+        {
+          "stepName": "Branch2",
+          "stepDescription": "Conditional step with true-step and false-step",
+          "requiredProperties": [],
+          "producedProperties": [],
+          "subSteps": [
+            {
+              "stepName": "NestedParallel1",
+              "stepDescription": "Parallel step with 2 sub steps",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [
+                {
+                  "stepName": "NestedParallel1",
+                  "stepDescription": "Simple step",
+                  "requiredProperties": [],
+                  "producedProperties": [],
+                  "subSteps": [],
+                  "annotation": [
+                    "Required properties: none - please set this in the workflow",
+                    "Produced properties: none - please set this in the workflow"
+                  ]
+                },
+                {
+                  "stepName": "NestedParallel2",
+                  "stepDescription": "Simple step",
+                  "requiredProperties": [],
+                  "producedProperties": [],
+                  "subSteps": [],
+                  "annotation": [
+                    "Required properties: none - please set this in the workflow",
+                    "Produced properties: none - please set this in the workflow"
+                  ]
+                }
+              ],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            },
+            {
+              "stepName": "FalseBranch",
+              "stepDescription": "Simple step",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            }
+          ],
+          "annotation": [
+            "Required properties: none - please set this in the workflow",
+            "Produced properties: none - please set this in the workflow"
+          ]
+        }
+      ],
+      "annotation": [
+        "Produced properties: none - please set this in the workflow"
+      ]
+    },
+    {
+      "stepName": "Conditional 2",
+      "stepDescription": "Conditional step with true-step and false-step",
+      "requiredProperties": [],
+      "producedProperties": [],
+      "subSteps": [
+        {
+          "stepName": "Parallel",
+          "stepDescription": "Parallel step with 2 sub steps",
+          "requiredProperties": [],
+          "producedProperties": [],
+          "subSteps": [
+            {
+              "stepName": "TrueParallel1",
+              "stepDescription": "Simple step",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            },
+            {
+              "stepName": "TrueParallel2",
+              "stepDescription": "Simple step",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            }
+          ],
+          "annotation": [
+            "Required properties: none - please set this in the workflow",
+            "Produced properties: none - please set this in the workflow"
+          ]
+        },
+        {
+          "stepName": "FalseBranch",
+          "stepDescription": "Parallel step with 2 sub steps",
+          "requiredProperties": [],
+          "producedProperties": [],
+          "subSteps": [
+            {
+              "stepName": "FalseParallel1",
+              "stepDescription": "Simple step",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            },
+            {
+              "stepName": "FalseParallel2",
+              "stepDescription": "Simple step",
+              "requiredProperties": [],
+              "producedProperties": [],
+              "subSteps": [],
+              "annotation": [
+                "Required properties: none - please set this in the workflow",
+                "Produced properties: none - please set this in the workflow"
+              ]
+            }
+          ],
+          "annotation": [
+            "Required properties: none - please set this in the workflow",
+            "Produced properties: none - please set this in the workflow"
+          ]
+        }
+      ],
+      "annotation": [
+        "Required properties: none - please set this in the workflow",
+        "Produced properties: none - please set this in the workflow"
+      ]
+    }
+  ],
+  "isSuccess": true,
+  "totalDuration": "00:00:00.0079610",
+  "executionLog": [
+    {
+      "stepIndex": 0,
+      "stepName": "AddProperties",
+      "timestamp": "2025-09-28T09:01:06.751328Z",
+      "eventType": "Started",
+      "message": "Starting",
+      "properties": {}
+    },
+    {
+      "stepIndex": 0,
+      "stepName": "AddProperties",
+      "timestamp": "2025-09-28T09:01:06.753593Z",
+      "eventType": "Completed",
+      "message": "Completed",
+      "durationMs": 2.488,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Parallel 1",
+      "timestamp": "2025-09-28T09:01:06.756717Z",
+      "eventType": "Started",
+      "message": "Starting",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Parallel 1",
+      "timestamp": "2025-09-28T09:01:06.758206Z",
+      "eventType": "ParallelStarted",
+      "message": "Starting 2 parallel steps",
+      "properties": {
+        "parallelStepCount": 2,
+        "parallelSteps": [
+          "Branch1",
+          "Branch2"
+        ]
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Branch1",
+      "timestamp": "2025-09-28T09:01:06.758441Z",
+      "eventType": "Started",
+      "message": "Parallel 1",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Branch1",
+      "timestamp": "2025-09-28T09:01:06.758449Z",
+      "eventType": "Completed",
+      "message": "Parallel 1",
+      "durationMs": 0.008,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Branch2",
+      "timestamp": "2025-09-28T09:01:06.75848Z",
+      "eventType": "Started",
+      "message": "Parallel 1",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Branch2",
+      "timestamp": "2025-09-28T09:01:06.759028Z",
+      "eventType": "ConditionalEvaluated",
+      "message": "Condition: True",
+      "properties": {
+        "workflow.conditionResult": true,
+        "workflow.branchTaken": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "NestedParallel1",
+      "timestamp": "2025-09-28T09:01:06.759028Z",
+      "eventType": "Started",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Parallel 1",
+      "timestamp": "2025-09-28T09:01:06.759034Z",
+      "eventType": "ParallelStarted",
+      "message": "Starting 2 parallel steps",
+      "properties": {
+        "parallelStepCount": 2,
+        "parallelSteps": [
+          "NestedParallel1",
+          "NestedParallel2"
+        ]
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "NestedParallel1",
+      "timestamp": "2025-09-28T09:01:06.759096Z",
+      "eventType": "Started",
+      "message": "NestedParallel1",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "NestedParallel1",
+      "timestamp": "2025-09-28T09:01:06.759097Z",
+      "eventType": "Completed",
+      "message": "NestedParallel1",
+      "durationMs": 0.057,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "NestedParallel2",
+      "timestamp": "2025-09-28T09:01:06.759099Z",
+      "eventType": "Started",
+      "message": "NestedParallel1",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "NestedParallel2",
+      "timestamp": "2025-09-28T09:01:06.759099Z",
+      "eventType": "Completed",
+      "message": "NestedParallel1",
+      "durationMs": 0,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "NestedParallel1",
+      "timestamp": "2025-09-28T09:01:06.759173Z",
+      "eventType": "Completed",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Branch2",
+      "timestamp": "2025-09-28T09:01:06.759173Z",
+      "eventType": "Completed",
+      "message": "Parallel 1",
+      "durationMs": 0.693,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 1,
+      "stepName": "Parallel 1",
+      "timestamp": "2025-09-28T09:01:06.759235Z",
+      "eventType": "Completed",
+      "message": "Completed",
+      "durationMs": 2.519,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "Conditional 2",
+      "timestamp": "2025-09-28T09:01:06.759254Z",
+      "eventType": "Started",
+      "message": "Starting",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "Conditional 2",
+      "timestamp": "2025-09-28T09:01:06.759282Z",
+      "eventType": "ConditionalEvaluated",
+      "message": "Condition: True",
+      "properties": {
+        "workflow.conditionResult": true,
+        "workflow.branchTaken": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "Parallel",
+      "timestamp": "2025-09-28T09:01:06.759282Z",
+      "eventType": "Started",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "Conditional 2",
+      "timestamp": "2025-09-28T09:01:06.759284Z",
+      "eventType": "ParallelStarted",
+      "message": "Starting 2 parallel steps",
+      "properties": {
+        "parallelStepCount": 2,
+        "parallelSteps": [
+          "TrueParallel1",
+          "TrueParallel2"
+        ]
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "TrueParallel1",
+      "timestamp": "2025-09-28T09:01:06.759285Z",
+      "eventType": "Started",
+      "message": "Parallel",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "TrueParallel1",
+      "timestamp": "2025-09-28T09:01:06.759285Z",
+      "eventType": "Completed",
+      "message": "Parallel",
+      "durationMs": 0,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "TrueParallel2",
+      "timestamp": "2025-09-28T09:01:06.759286Z",
+      "eventType": "Started",
+      "message": "Parallel",
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "TrueParallel2",
+      "timestamp": "2025-09-28T09:01:06.759286Z",
+      "eventType": "Completed",
+      "message": "Parallel",
+      "durationMs": 0,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "Parallel",
+      "timestamp": "2025-09-28T09:01:06.759287Z",
+      "eventType": "Completed",
+      "durationMs": 0.005,
+      "properties": {
+        "payment.successful": true
+      }
+    },
+    {
+      "stepIndex": 2,
+      "stepName": "Conditional 2",
+      "timestamp": "2025-09-28T09:01:06.759289Z",
+      "eventType": "Completed",
+      "message": "Completed",
+      "durationMs": 0.035,
+      "properties": {
+        "payment.successful": true
+      }
+    }
+  ]
+}

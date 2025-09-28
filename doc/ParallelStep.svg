@@ -1,0 +1,341 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  contentStyleType="text/css"
+  height="439px"
+  preserveAspectRatio="none"
+  style="width:487px;height:439px;background:#FFFFFF;"
+  version="1.1"
+  viewBox="0 0 487 439"
+  width="487px"
+  zoomAndPan="magnify">
+  <defs />
+  <g>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      font-weight="bold"
+      lengthAdjust="spacing"
+      textLength="323.4375"
+      x="80.2813"
+      y="34.5332">Parallel Step — Fan-out branches, then merge</text>
+    <ellipse
+      cx="223"
+      cy="58.6094"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="104"
+      x="171"
+      y="88.6094" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="84"
+      x="181"
+      y="111.0664">Ctx_in = {k1,k2}</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="434"
+      x="11"
+      y="143.7031" />
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="121"
+      x="23"
+      y="169.7031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="52"
+      x="33"
+      y="192.1602">Branch A;</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="101"
+      x="33"
+      y="207.2539">{k1,k2} -&gt; {k1,k2,p}</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="121"
+      x="164"
+      y="169.7031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="53"
+      x="174"
+      y="192.1602">Branch B;</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="101"
+      x="174"
+      y="207.2539">{k1,k2} -&gt; {k1,k2,q}</text>
+    <rect
+      fill="#F1F1F1"
+      height="50.1875"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="118"
+      x="313"
+      y="169.7031" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="54"
+      x="323"
+      y="192.1602">Branch C;</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="98"
+      x="323"
+      y="207.2539">{k1,k2} -&gt; {k1,k2,r}</text>
+    <rect
+      fill="#555555"
+      height="6"
+      rx="2.5"
+      ry="2.5"
+      style="stroke:#555555;stroke-width:1.0;"
+      width="434"
+      x="11"
+      y="239.8906" />
+    <path
+      d="M283,255.8906 L283,289.5938 L263,293.5938 L283,297.5938 L283,331.2969 A0,0 0 0 0 283,331.2969 L475,331.2969 A0,0 0 0 0 475,331.2969 L475,265.8906 L465,255.8906 L283,255.8906 A0,0 0 0 0 283,255.8906 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M465,255.8906 L465,265.8906 L475,265.8906 L465,255.8906 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="118"
+      x="289"
+      y="274.3857">Define merge policy:</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="119"
+      x="289"
+      y="290.7373">- Union: {k1,k2,p,q,r}</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="111"
+      x="289"
+      y="307.0889">- Conflict resolution</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="163"
+      x="297"
+      y="323.4404">(names, types, timestamps)</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="80"
+      x="183"
+      y="276.0469" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="60"
+      x="193"
+      y="298.5039">Merge/Join</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="138"
+      x="154"
+      y="351.2969" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="118"
+      x="164"
+      y="373.7539">Ctx_out = {k1,k2,p,q,r}</text>
+    <ellipse
+      cx="223"
+      cy="417.3906"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="223"
+      cy="417.3906"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="223"
+      x2="223"
+      y1="68.6094"
+      y2="88.6094" />
+    <polygon
+      fill="#181818"
+      points="219,78.6094,223,88.6094,227,78.6094,223,82.6094"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="83.5"
+      x2="83.5"
+      y1="149.7031"
+      y2="169.7031" />
+    <polygon
+      fill="#181818"
+      points="79.5,159.7031,83.5,169.7031,87.5,159.7031,83.5,163.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="224.5"
+      x2="224.5"
+      y1="149.7031"
+      y2="169.7031" />
+    <polygon
+      fill="#181818"
+      points="220.5,159.7031,224.5,169.7031,228.5,159.7031,224.5,163.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="372"
+      x2="372"
+      y1="149.7031"
+      y2="169.7031" />
+    <polygon
+      fill="#181818"
+      points="368,159.7031,372,169.7031,376,159.7031,372,163.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="83.5"
+      x2="83.5"
+      y1="219.8906"
+      y2="239.8906" />
+    <polygon
+      fill="#181818"
+      points="79.5,229.8906,83.5,239.8906,87.5,229.8906,83.5,233.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="224.5"
+      x2="224.5"
+      y1="219.8906"
+      y2="239.8906" />
+    <polygon
+      fill="#181818"
+      points="220.5,229.8906,224.5,239.8906,228.5,229.8906,224.5,233.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="372"
+      x2="372"
+      y1="219.8906"
+      y2="239.8906" />
+    <polygon
+      fill="#181818"
+      points="368,229.8906,372,239.8906,376,229.8906,372,233.8906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="223"
+      x2="223"
+      y1="123.7031"
+      y2="143.7031" />
+    <polygon
+      fill="#181818"
+      points="219,133.7031,223,143.7031,227,133.7031,223,137.7031"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="223"
+      x2="223"
+      y1="245.8906"
+      y2="276.0469" />
+    <polygon
+      fill="#181818"
+      points="219,266.0469,223,276.0469,227,266.0469,223,270.0469"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="223"
+      x2="223"
+      y1="311.1406"
+      y2="351.2969" />
+    <polygon
+      fill="#181818"
+      points="219,341.2969,223,351.2969,227,341.2969,223,345.2969"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="223"
+      x2="223"
+      y1="386.3906"
+      y2="406.3906" />
+    <polygon
+      fill="#181818"
+      points="219,396.3906,223,406.3906,227,396.3906,223,400.3906"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <!--SRC=[TP31IiGm48RlUOh_gD0YUanPmUtYGH04yIP8NATjQ3h9fhFW8e8FuHFw92RPHHJMKvYPB__yyuiLHxWpqJX73lT20LyVdxWsNFkju3aQNWyqLv2161F5dfIQnKHHkfNN9yjOu6qyhyQBzqQfpiTH0NfP_k6gUUJ34FNbWQj28ZC8qnlBl_3bKNpp7zuUnMF2YLzGh2XzcosVtNZBZM8lX6ZxGPBAYZhBj3y9mJkxtkdKhl70rhF-CLjjacGPj9wxX0aYpTvj9M6f3vomcKf4kr0UcoenKvXFYv6yLUtJof4k_YetEKuVlW40]-->
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+@startuml TransformStepRemove
+title Transform Step — Replace/remove original variable
+
+start
+:Ctx_in = {a, ...};
+
+:Transform T: a -> b (replace/remove a);
+note right
+  Reads a
+  Produces b
+  Removes a
+end note
+
+:Ctx_out = {b, ...};
+
+stop
+@enduml

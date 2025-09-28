@@ -1,0 +1,16 @@
+@startuml
+title Simple Step — Calls a function with copied context
+
+start
+:Context_in = {vars...};
+
+:Step S (call F)\nUses Context_in;
+note right
+  Input:  {vars...}
+  Effect: Add/modify e.g. {+x, +y}
+end note
+
+:Context_out = {vars..., x, y};
+
+stop
+@enduml

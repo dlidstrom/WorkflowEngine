@@ -1,0 +1,26 @@
+@startuml ParallelStep
+title Parallel Step — Fan-out branches, then merge
+
+start
+:Ctx_in = {k1,k2};
+
+fork
+  :Branch A;\n{k1,k2} -> {k1,k2,p};
+fork again
+  :Branch B;\n{k1,k2} -> {k1,k2,q};
+fork again
+  :Branch C;\n{k1,k2} -> {k1,k2,r};
+end fork
+
+:Merge/Join;
+note right
+  Define merge policy:
+  - Union: {k1,k2,p,q,r}
+  - Conflict resolution
+    (names, types, timestamps)
+end note
+
+:Ctx_out = {k1,k2,p,q,r};
+
+stop
+@enduml

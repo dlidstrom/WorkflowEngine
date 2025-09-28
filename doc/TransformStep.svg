@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  contentStyleType="text/css"
+  height="300px"
+  preserveAspectRatio="none"
+  style="width:327px;height:300px;background:#FFFFFF;"
+  version="1.1"
+  viewBox="0 0 327 300"
+  width="327px"
+  zoomAndPan="magnify">
+  <defs />
+  <g>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="14"
+      font-weight="bold"
+      lengthAdjust="spacing"
+      textLength="284.4375"
+      x="20"
+      y="34.5332">Transform Step — Keep original variable</text>
+    <ellipse
+      cx="109.7188"
+      cy="58.6094"
+      fill="#222222"
+      rx="10"
+      ry="10"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="97"
+      x="61.2188"
+      y="88.6094" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="77"
+      x="71.2188"
+      y="111.0664">Ctx_in = {a, ...}</text>
+    <path
+      d="M215.7188,133.7031 L215.7188,159.2305 L195.7188,163.2305 L215.7188,167.2305 L215.7188,192.7578 A0,0 0 0 0 215.7188,192.7578 L302.7188,192.7578 A0,0 0 0 0 302.7188,192.7578 L302.7188,143.7031 L292.7188,133.7031 L215.7188,133.7031 A0,0 0 0 0 215.7188,133.7031 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <path
+      d="M292.7188,133.7031 L292.7188,143.7031 L302.7188,143.7031 L292.7188,133.7031 "
+      fill="#FEFFDD"
+      style="stroke:#181818;stroke-width:0.5;" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="48"
+      x="221.7188"
+      y="152.1982">Reads a</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="66"
+      x="221.7188"
+      y="168.5498">Produces b</text>
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="13"
+      lengthAdjust="spacing"
+      textLength="48"
+      x="221.7188"
+      y="184.9014">Keeps a</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="172"
+      x="23.7188"
+      y="145.6836" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="152"
+      x="33.7188"
+      y="168.1406">Transform T: a -&gt; b (keep a)</text>
+    <rect
+      fill="#F1F1F1"
+      height="35.0938"
+      rx="12.5"
+      ry="12.5"
+      style="stroke:#181818;stroke-width:0.5;"
+      width="117"
+      x="51.2188"
+      y="212.7578" />
+    <text
+      fill="#000000"
+      font-family="sans-serif"
+      font-size="12"
+      lengthAdjust="spacing"
+      textLength="97"
+      x="61.2188"
+      y="235.2148">Ctx_out = {a, b, ...}</text>
+    <ellipse
+      cx="109.7188"
+      cy="278.8516"
+      fill="none"
+      rx="11"
+      ry="11"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <ellipse
+      cx="109.7188"
+      cy="278.8516"
+      fill="#222222"
+      rx="6"
+      ry="6"
+      style="stroke:#222222;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="109.7188"
+      x2="109.7188"
+      y1="68.6094"
+      y2="88.6094" />
+    <polygon
+      fill="#181818"
+      points="105.7188,78.6094,109.7188,88.6094,113.7188,78.6094,109.7188,82.6094"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="109.7188"
+      x2="109.7188"
+      y1="123.7031"
+      y2="145.6836" />
+    <polygon
+      fill="#181818"
+      points="105.7188,135.6836,109.7188,145.6836,113.7188,135.6836,109.7188,139.6836"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="109.7188"
+      x2="109.7188"
+      y1="180.7773"
+      y2="212.7578" />
+    <polygon
+      fill="#181818"
+      points="105.7188,202.7578,109.7188,212.7578,113.7188,202.7578,109.7188,206.7578"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <line
+      style="stroke:#181818;stroke-width:1.0;"
+      x1="109.7188"
+      x2="109.7188"
+      y1="247.8516"
+      y2="267.8516" />
+    <polygon
+      fill="#181818"
+      points="105.7188,257.8516,109.7188,267.8516,113.7188,257.8516,109.7188,261.8516"
+      style="stroke:#181818;stroke-width:1.0;" />
+    <!--SRC=[HOqn2W8n54JxVuef5NGFa4KRInlHxUN7_MfmJPRahmWYU0XFw4bCKBIR6ORtr6adQ2Bxj0_nZ8rAZzVZYQNa4A8xECyTBXmTsqw8ad9KCWkzRft733UUeAggUqra_fZ6W36Tms9qAY0Ur-I32ZBmg0IiXTi4pcaLGpli9C7cKgnb5j-Y_EbZ2eD-LVPdInhwDm00]-->
+  </g>
+</svg>
